@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Assets"
+  short_description: "App icon, splash and screenshot assets with checks"
+  default_prompt: "Use $app-assets to create and check my app icon and splash."

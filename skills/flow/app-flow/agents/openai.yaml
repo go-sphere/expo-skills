@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Flow"
+  short_description: "Route an Expo app task to the right stage skill"
+  default_prompt: "Use $app-flow to pick the next stage for my Expo app."

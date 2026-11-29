@@ -1,0 +1,373 @@
+[
+  {
+    "id": "app-flow.s1",
+    "prompt": "i have an expo app idea but no idea what order to do things in. docs first? prototype? what's the plan from here to the app store",
+    "expected": [
+      "app-flow"
+    ],
+    "kind": "should",
+    "notes": "process question"
+  },
+  {
+    "id": "app-flow.s2",
+    "prompt": "where am i in the expo dev flow, i have app/ routes and tests but no eas.json yet, what should i do next",
+    "expected": [
+      "app-flow"
+    ],
+    "kind": "should",
+    "notes": "stage detection from files"
+  },
+  {
+    "id": "app-flow.s3",
+    "prompt": "walk me through the whole lifecycle of shipping my expo app, which stage needs what",
+    "expected": [
+      "app-flow"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-flow.nm",
+    "prompt": "how do i set up expo router tabs in my expo app",
+    "expected": [
+      "expo-router"
+    ],
+    "kind": "near-miss",
+    "notes": "API how-to belongs to the official skill"
+  },
+  {
+    "id": "app-docs.s1",
+    "prompt": "write a PRD for my expo habit tracker app before i start coding",
+    "expected": [
+      "app-docs"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-docs.s2",
+    "prompt": "can you spec out the offline notes feature, screens, routes, what permissions it needs",
+    "expected": [
+      "app-docs"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-docs.s3",
+    "prompt": "our docs/PRODUCT.md is out of date after i renamed a bunch of routes, sync it with the code",
+    "expected": [
+      "app-docs"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-docs.nm",
+    "prompt": "write the README for my expo app with install and run instructions",
+    "expected": [],
+    "kind": "near-miss",
+    "notes": "README is not product docs"
+  },
+  {
+    "id": "app-prototype.s1",
+    "prompt": "i want to quickly try whether a swipe-to-archive inbox feels good on a phone, just throw something together",
+    "expected": [
+      "app-prototype"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-prototype.s2",
+    "prompt": "prototype this onboarding flow in expo go with fake data, i don't care about the backend yet",
+    "expected": [
+      "app-prototype"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-prototype.s3",
+    "prompt": "should i keep this spike code or rewrite it, it was a one hour experiment",
+    "expected": [
+      "app-prototype"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-prototype.nm",
+    "prompt": "build the production settings screen with grouped native rows",
+    "expected": [
+      "expo-ui"
+    ],
+    "kind": "near-miss",
+    "notes": "production UI, not a throwaway"
+  },
+  {
+    "id": "app-assets.s1",
+    "prompt": "make me an app icon and splash screen for my expo app, flat blue, a paper plane",
+    "expected": [
+      "app-assets"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-assets.s2",
+    "prompt": "app store connect says my icon can't have transparency or an alpha channel",
+    "expected": [
+      "app-assets"
+    ],
+    "kind": "should",
+    "notes": "alpha rejection symptom"
+  },
+  {
+    "id": "app-assets.s3",
+    "prompt": "android adaptive icon looks cropped and tiny on my pixel",
+    "expected": [
+      "app-assets"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-assets.nm",
+    "prompt": "how do i show SF Symbols icons inside my tab bar",
+    "expected": [
+      "expo-native-ui"
+    ],
+    "kind": "near-miss",
+    "notes": "in-app icons"
+  },
+  {
+    "id": "app-polish.s1",
+    "prompt": "the app feels flat and laggy when i tap things, make it feel more native",
+    "expected": [
+      "app-polish"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-polish.s2",
+    "prompt": "this list screen shows a blank page when there is no data and a spinner forever on error, fix the states",
+    "expected": [
+      "app-polish"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-polish.s3",
+    "prompt": "do an accessibility and touch target pass on the checkout screen",
+    "expected": [
+      "app-polish"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-polish.nm",
+    "prompt": "write a reanimated spring for my bottom sheet drag with velocity handoff",
+    "expected": [
+      "expo-animation"
+    ],
+    "kind": "near-miss",
+    "notes": "motion implementation"
+  },
+  {
+    "id": "app-storage.s1",
+    "prompt": "where should i save user notes locally in expo, and how do i handle schema changes later",
+    "expected": [
+      "app-storage"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-storage.s2",
+    "prompt": "users lost their data after updating my app, i changed the sqlite tables",
+    "expected": [
+      "app-storage"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-storage.s3",
+    "prompt": "where do i keep the auth token on device, and what happens on reinstall",
+    "expected": [
+      "app-storage"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-storage.nm",
+    "prompt": "cache api responses and refetch on focus with react query",
+    "expected": [
+      "expo-data-fetching"
+    ],
+    "kind": "near-miss",
+    "notes": "server data"
+  },
+  {
+    "id": "app-performance.s1",
+    "prompt": "my expo app is slow, the feed list janks when scrolling on android",
+    "expected": [
+      "app-performance"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-performance.s2",
+    "prompt": "cold start takes 5 seconds, how do i find out why",
+    "expected": [
+      "app-performance"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-performance.s3",
+    "prompt": "bundle size is huge, what is in it and what can i cut",
+    "expected": [
+      "app-performance"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-performance.nm",
+    "prompt": "set up expo-observe to collect startup metrics from production users",
+    "expected": [
+      "eas-observe"
+    ],
+    "kind": "near-miss",
+    "notes": "field metrics"
+  },
+  {
+    "id": "app-testing.s1",
+    "prompt": "add jest tests for my expo app, set up jest-expo and test this component",
+    "expected": [
+      "app-testing"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-testing.s2",
+    "prompt": "write a maestro flow for sign in and creating a note",
+    "expected": [
+      "app-testing"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-testing.s3",
+    "prompt": "CI is red and i don't know which checks my expo project should run before merging",
+    "expected": [
+      "app-testing"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-testing.nm",
+    "prompt": "write an eas workflow yaml that builds on every push to main",
+    "expected": [
+      "eas-workflows"
+    ],
+    "kind": "near-miss",
+    "notes": "pipeline YAML"
+  },
+  {
+    "id": "app-release-prep.s1",
+    "prompt": "is my expo app ready for a production build? check my config before i run eas build",
+    "expected": [
+      "app-release-prep"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-release-prep.s2",
+    "prompt": "production build behaves differently from dev, crashes on launch only in release",
+    "expected": [
+      "app-release-prep"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-release-prep.s3",
+    "prompt": "pre-release checklist for testflight, env vars, permissions, versions",
+    "expected": [
+      "app-release-prep"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-release-prep.nm",
+    "prompt": "run eas build for ios production and submit it to testflight",
+    "expected": [
+      "eas-app-stores"
+    ],
+    "kind": "near-miss",
+    "notes": "executing the build"
+  },
+  {
+    "id": "app-store-launch.s1",
+    "prompt": "will my app pass app review? it has accounts, a subscription and uses the camera",
+    "expected": [
+      "app-store-launch"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-store-launch.s2",
+    "prompt": "help me fill in the app privacy labels and google play data safety form",
+    "expected": [
+      "app-store-launch"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-store-launch.s3",
+    "prompt": "apple rejected my app under 5.1.1, what do i do and how do i write the review notes",
+    "expected": [
+      "app-store-launch"
+    ],
+    "kind": "should"
+  },
+  {
+    "id": "app-store-launch.nm",
+    "prompt": "set up eas submit with a google play service account json",
+    "expected": [
+      "eas-app-stores"
+    ],
+    "kind": "near-miss",
+    "notes": "submit mechanics"
+  },
+  {
+    "id": "combo.01",
+    "prompt": "i finished the prototype and it was a keeper, now write the spec for it and then plan where the data gets stored offline",
+    "expected": [
+      "app-docs",
+      "app-storage"
+    ],
+    "kind": "combo"
+  },
+  {
+    "id": "combo.02",
+    "prompt": "the build is done, can you check the config is production ready and then prepare my store listing and privacy answers",
+    "expected": [
+      "app-release-prep",
+      "app-store-launch"
+    ],
+    "kind": "combo"
+  },
+  {
+    "id": "combo.03",
+    "prompt": "my sheet animation drops frames on android and the list behind it stutters, profile it and fix the cause",
+    "expected": [
+      "app-performance",
+      "expo-animation"
+    ],
+    "kind": "combo",
+    "notes": "one app skill plus the official owner of the motion code"
+  },
+  {
+    "id": "none.01",
+    "prompt": "write a python script that renames all my photos by date",
+    "expected": [],
+    "kind": "none"
+  },
+  {
+    "id": "none.02",
+    "prompt": "explain how a b-tree index works in postgres",
+    "expected": [],
+    "kind": "none"
+  }
+]

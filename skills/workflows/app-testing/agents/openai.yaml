@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Testing"
+  short_description: "Jest, Router and Maestro test ladder for Expo"
+  default_prompt: "Use $app-testing to add and run tests for this Expo app."

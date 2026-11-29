@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Docs"
+  short_description: "Write a PRD and feature specs for an Expo app"
+  default_prompt: "Use $app-docs to draft a product doc for my Expo app."

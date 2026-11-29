@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Release Prep"
+  short_description: "Pre-flight gate before an Expo production build"
+  default_prompt: "Use $app-release-prep to check if this app is ready to build."

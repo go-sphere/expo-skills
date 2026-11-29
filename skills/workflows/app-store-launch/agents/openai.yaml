@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Store Launch"
+  short_description: "Review-risk audit, privacy answers and store listing"
+  default_prompt: "Use $app-store-launch to prepare the store launch pack."

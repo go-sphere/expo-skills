@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Polish"
+  short_description: "Feedback, states and accessibility polish for screens"
+  default_prompt: "Use $app-polish to audit how this screen feels."

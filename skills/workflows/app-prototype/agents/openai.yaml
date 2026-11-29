@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Prototype"
+  short_description: "Throwaway Expo prototype to answer one question"
+  default_prompt: "Use $app-prototype to prototype this idea in Expo Go."

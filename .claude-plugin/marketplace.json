@@ -1,0 +1,63 @@
+{
+  "name": "awesome-expo-agent-skills",
+  "owner": {
+    "name": "awesome-expo-agent-skills contributors"
+  },
+  "metadata": {
+    "description": "A development-flow layer for Expo apps: docs, prototype, assets, polish, storage, performance, testing, release prep and store launch. Designed to be used with the official expo/skills plugin."
+  },
+  "plugins": [
+    {
+      "name": "expo-flow",
+      "source": "./",
+      "strict": false,
+      "description": "Everything: the stage router plus all 9 app-flow skills. Use alongside the official expo plugin.",
+      "skills": [
+        "./skills/flow/app-flow",
+        "./skills/workflows/app-docs",
+        "./skills/workflows/app-prototype",
+        "./skills/workflows/app-testing",
+        "./skills/workflows/app-release-prep",
+        "./skills/workflows/app-store-launch",
+        "./skills/disciplines/app-assets",
+        "./skills/disciplines/app-polish",
+        "./skills/disciplines/app-storage",
+        "./skills/disciplines/app-performance"
+      ]
+    },
+    {
+      "name": "expo-flow-router",
+      "source": "./",
+      "strict": false,
+      "description": "Only the stage router (app-flow), which points at the right stage and official skills.",
+      "skills": [
+        "./skills/flow/app-flow"
+      ]
+    },
+    {
+      "name": "expo-flow-workflows",
+      "source": "./",
+      "strict": false,
+      "description": "Process skills: docs, prototype, testing, release prep, store launch.",
+      "skills": [
+        "./skills/workflows/app-docs",
+        "./skills/workflows/app-prototype",
+        "./skills/workflows/app-testing",
+        "./skills/workflows/app-release-prep",
+        "./skills/workflows/app-store-launch"
+      ]
+    },
+    {
+      "name": "expo-flow-disciplines",
+      "source": "./",
+      "strict": false,
+      "description": "Cross-cutting skills: assets, interaction polish, storage, performance.",
+      "skills": [
+        "./skills/disciplines/app-assets",
+        "./skills/disciplines/app-polish",
+        "./skills/disciplines/app-storage",
+        "./skills/disciplines/app-performance"
+      ]
+    }
+  ]
+}
