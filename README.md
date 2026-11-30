@@ -47,15 +47,14 @@ Stages are a default order, not a gate: a slow list needs only stage 6, a bug fi
 
 ## Install
 
-Use the `skills` CLI or the Claude Code plugin marketplace. Replace `OWNER` with the GitHub owner
-that hosts this repo.
+Use the `skills` CLI or the Claude Code plugin marketplace.
 
 ```bash
 # any agent
-npx skills add OWNER/awesome-expo-agent-skills
+npx skills add go-sphere/awesome-expo-agent-skills
 
 # Claude Code
-claude plugin marketplace add OWNER/awesome-expo-agent-skills
+claude plugin marketplace add go-sphere/awesome-expo-agent-skills
 claude plugin install expo-flow@awesome-expo-agent-skills
 ```
 
