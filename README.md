@@ -1,4 +1,4 @@
-# awesome-expo-agent-skills
+# expo-skills
 
 **A development-flow layer for building Expo apps with AI coding agents.** Nine small skills and a
 stage router that cover the work *around* the code: write the product doc, prototype one question,
@@ -51,11 +51,11 @@ Use the `skills` CLI or the Claude Code plugin marketplace.
 
 ```bash
 # any agent
-npx skills add go-sphere/awesome-expo-agent-skills
+npx skills add go-sphere/expo-skills
 
 # Claude Code
-claude plugin marketplace add go-sphere/awesome-expo-agent-skills
-claude plugin install expo-flow@awesome-expo-agent-skills
+claude plugin marketplace add go-sphere/expo-skills
+claude plugin install expo-flow@expo-skills
 ```
 
 Install the official plugin too:

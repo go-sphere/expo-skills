@@ -1,7 +1,7 @@
 {
-  "name": "awesome-expo-agent-skills",
+  "name": "expo-skills",
   "owner": {
-    "name": "awesome-expo-agent-skills contributors"
+    "name": "expo-skills contributors"
   },
   "metadata": {
     "description": "A development-flow layer for Expo apps: docs, prototype, assets, polish, storage, performance, testing, release prep and store launch. Designed to be used with the official expo/skills plugin."
